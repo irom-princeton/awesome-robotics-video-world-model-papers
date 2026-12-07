@@ -291,7 +291,8 @@ Maintained as a living document. PRs welcome.
 **TASTE-Rob: Advancing Video Generation of Task-Oriented Hand-Object Interaction** (2025) [[Paper]](https://arxiv.org/abs/2503.10945) — *CVPR*  
 **GEVRm: Goal-Expressive Video Generation Model for Robust Visual Manipulation** (2025) [[Paper]](https://arxiv.org/abs/2502.09268)  
 **DreamVLA: A Vision-Language-Action Model Dreamed with Comprehensive World Knowledge** (2025) [[Paper]](https://arxiv.org/abs/2507.04447)  
-**VLMPC: Vision-Language Model Predictive Control for Robotic Manipulation** (2024) [[Paper]](https://arxiv.org/abs/2407.09829)
+**VLMPC: Vision-Language Model Predictive Control for Robotic Manipulation** (2024) [[Paper]](https://arxiv.org/abs/2407.09829)  
+**ContactFlow: A video action conditioning that transfers across embodiments** (2026) [[Paper]](https://arxiv.org/abs/2607.26579)
 
 ### 🏆 Reward Learning from Video
 
